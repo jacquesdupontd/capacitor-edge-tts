@@ -1,0 +1,26 @@
+# Source files (TypeScript)
+src/
+
+# Config files
+tsconfig.json
+rollup.config.mjs
+.eslintrc
+.prettierrc
+
+# Development files
+.gitignore
+.github/
+
+# Android build artifacts
+android/.gradle/
+android/build/
+android/*.iml
+
+# iOS build artifacts
+ios/Pods/
+ios/*.xcworkspace
+ios/DerivedData/
+
+# IDE
+.idea/
+.vscode/

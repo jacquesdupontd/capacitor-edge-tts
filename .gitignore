@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Android
+android/.gradle/
+android/build/
+android/local.properties
+android/*.iml
+
+# iOS
+ios/Pods/
+ios/*.xcworkspace
+ios/DerivedData/
